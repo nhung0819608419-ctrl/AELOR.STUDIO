@@ -1,0 +1,6 @@
+{
+  "name": "AELOR.Studio — Minimal Wear For Everyday",
+  "description": "Ứng dụng mua sắm di động của thương hiệu thời trang local brand tối giản AELOR.Studio với bộ sưu tập thiết yếu, bảng quy đổi size và AI Stylist gợi ý phối đồ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
